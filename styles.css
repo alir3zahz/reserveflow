@@ -11,3 +11,15 @@ body {
     background: white;
   }
   
+  *,
+  *::before,
+  *::after {
+      box-sizing: border-box;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 3px;
+  }
